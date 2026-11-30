@@ -2850,14 +2850,14 @@ files = [
 
 [[package]]
 name = "syrupy"
-version = "6.1.1"
+version = "7.0.3"
 description = "Pytest Snapshot Test Utility"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "syrupy-6.1.1-py3-none-any.whl", hash = "sha256:6ac9ac6a42d70ae44156f5f157a9563b9bb8cc96dcf9364327f330463bff889a"},
-    {file = "syrupy-6.1.1.tar.gz", hash = "sha256:7e584a8df4ede6dd3c1c44a77f9edc46186b6767a73dea6f0083044946839a59"},
+    {file = "syrupy-7.0.3-py3-none-any.whl", hash = "sha256:020b4688b46887accb7365fdef7983e6a157f1e6984d1e00571d3d40cfebce51"},
+    {file = "syrupy-7.0.3.tar.gz", hash = "sha256:91f8b02111c3094a9a6a7eb80b6807f35a298f9d3c3d3cbf27d4e2c4c3ff8b1e"},
 ]
 
 [package.dependencies]
@@ -3163,4 +3163,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "cd2b35ca0d2cb00e5eed90ba97e7326ca85116a0440d7cd4f4f5acbe07e205b3"
+content-hash = "1771f8cebf1606a21288990826140cef02284b3143c879839f58a69c538314d5"
